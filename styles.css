@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  overflow: hidden;
+}
+
+.wrapper {
+  text-align: center;
+  animation: fadeIn 1.5s ease-out forwards;
+  position: relative;
+}
+
+.lang-select {
+  position: fixed;       /* закріплює вікно незалежно від контенту */
+  top: 20px;
+  right: 20px;
+  z-index: 100;          /* щоб не ховалось за текст */
+}
+
+select {
+  background: rgba(17, 17, 17, 0.9);
+  color: #FFD700;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+select:hover {
+  border-color: #FFD700;
+  box-shadow: 0 0 10px #FFD70080;
+  transform: translateY(-1px);
+}
+
+.logo {
+  font-size: 3.5rem;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #ffea00, #ffaa00, #ffea00, #ffaa00);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glow 4s infinite linear, shine 6s infinite linear;
+  text-transform: uppercase;
+}
+
+.desc {
+  color: #777;
+  margin-top: 20px;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 10px #ffea00; }
+  50% { text-shadow: 0 0 30px #ffaa00; }
+  100% { text-shadow: 0 0 10px #ffea00; }
+}
+
+@keyframes shine {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.play-btn {
+  background: linear-gradient(90deg,#ffea00,#ffaa00);
+  border: none;
+  color: #000;
+  font-weight: 700;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 30px;
+  font-family: 'Orbitron', sans-serif;
+  transition: all 0.2s ease;
+}
+.play-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ffaa00aa;
+}
+
+.hidden {
+  display: none;
+}
+
+.game {
+  position: relative;
+  width: 400px;
+  height: 300px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  margin: 30px auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#target {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(circle, #ffea00 0%, #ffaa00 80%);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ffaa00aa;
+}
+
+.scoreboard {
+  text-align: center;
+  color: #FFD700;
+  font-family: 'Orbitron', sans-serif;
+  margin-top: 10px;
+}

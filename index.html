@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>SIVI GAMES — Under Construction</title>
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="description" content="SIVI GAMES — ігрова спільнота, сервери DayZ, CS2, Rust. Новини, івенти, статистика гравців.">
+  <meta name="keywords" content="SIVI GAMES, DayZ сервер, CS2 сервер, Rust сервер, SIVI, ігрова спільнота, сервери, кіберспорт, ігри, геймери, український сервер, SIVI City, PvP, виживання, топ сервер">
+  <meta name="author" content="SIVI GAMES Team">
+  <meta name="robots" content="index, follow">
+</head>
+<body>
+
+  <div class="lang-select">
+    <select id="lang" onchange="setLang(this.value)">
+      <option value="en">EN</option>
+      <option value="uk">UA</option>
+      <option value="ru">RU</option>
+      <option value="kk">KZ</option>
+      <option value="es">ES</option>
+    </select>
+  </div>
+
+  <div class="wrapper">
+    <h1 class="logo" id="title">SIVI GAMES</h1>
+    <p class="desc" id="desc">Website under development. We're building a new platform for gamers.</p>
+    <button id="playBtn" class="play-btn">🎮 Play mini-game</button>
+    <div id="gameContainer" class="game hidden">
+      <div id="target"></div>
+      <div class="scoreboard">
+        <span id="score">Score: 0</span> | <span id="best">Best: 0</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/lang.js"></script>
+  <script src="/game.js"></script>
+</body>
+</html>
